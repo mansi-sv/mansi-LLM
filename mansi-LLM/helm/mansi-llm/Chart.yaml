@@ -1,0 +1,6 @@
+apiVersion: v2
+name: mansi-llm
+description: Helm chart for the mansi-LLM inference service (FastAPI + Prometheus metrics)
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
